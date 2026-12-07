@@ -298,7 +298,7 @@ int main(void)
 
     step_init(k_max);
 
-    puts("Calculando m < M0 e n < N0 (Matveev)...");
+    puts("Calculando cotas m < M0 e n < N0 (Matveev)...");
     step_matveev(k_max, prec);
     puts("\nPRONTO!\n");
 
